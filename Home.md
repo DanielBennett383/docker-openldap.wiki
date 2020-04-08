@@ -4,12 +4,12 @@ docker run -p 389:389 -p 636:636 --name="LDAP" --env LDAP_ORGANISATION="Dark Wol
 
 ## Check LDAP/User is set up:
 
-docker exec Dan_LDAP ldapsearch -x -H ldap://localhost -b dc=monster-slayer,dc=com -D "cn=admin,dc=monster-slayer,dc=com" -w admin
-docker exec Dan_LDAP ldapsearch -x -H ldap://localhost -b dc=monster-slayer,dc=com -D "cn=Dan,dc=monster-slayer,dc=com" -w password
+docker exec LDAP ldapsearch -x -H ldap://localhost -b dc=monster-slayer,dc=com -D "cn=admin,dc=monster-slayer,dc=com" -w admin
+docker exec LDAP ldapsearch -x -H ldap://localhost -b dc=monster-slayer,dc=com -D "cn=Dan,dc=monster-slayer,dc=com" -w password
 
 ## Log in to container:
 
-docker exec -it Dan_LDAP bash
+docker exec -it LDAP bash
 
 
 ## Adding user through the command line (must create LDIF first):
