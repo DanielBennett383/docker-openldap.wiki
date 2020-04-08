@@ -5,6 +5,8 @@ docker run -p 389:389 -p 636:636 --name="LDAP" --env LDAP_ORGANISATION="Dark Wol
 ## Check LDAP/User is set up:
 
 docker exec LDAP ldapsearch -x -H ldap://localhost -b dc=monster-slayer,dc=com -D "cn=admin,dc=monster-slayer,dc=com" -w admin
+
+
 docker exec LDAP ldapsearch -x -H ldap://localhost -b dc=monster-slayer,dc=com -D "cn=Dan,dc=monster-slayer,dc=com" -w password
 
 ## Log in to container:
