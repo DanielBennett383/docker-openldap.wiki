@@ -23,6 +23,12 @@ cn: Eric
 
 objectclass: organizationalRole
 
+## Installing text editors on container:
+
+apt-get update
+
+apt-get install vim
+
 ## Helpful Resources:
 
 https://www.zytrax.com/books/ldap/
