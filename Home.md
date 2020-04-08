@@ -2,12 +2,9 @@
 
 docker run -p 389:389 -p 636:636 --name="LDAP" --env LDAP_ORGANISATION="Dark Wolf Solutions" --env LDAP_DOMAIN="monster-slayer.com" --env LDAP_ADMIN_PASSWORD="admin" --detach osixia/openldap:1.3.0
 
-## Check LDAP/User is set up:
+## Check LDAP is set up:
 
 docker exec LDAP ldapsearch -x -H ldap://localhost -b dc=monster-slayer,dc=com -D "cn=admin,dc=monster-slayer,dc=com" -w admin
-
-
-docker exec LDAP ldapsearch -x -H ldap://localhost -b dc=monster-slayer,dc=com -D "cn=Dan,dc=monster-slayer,dc=com" -w password
 
 ## Log in to container:
 
